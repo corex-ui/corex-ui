@@ -5,14 +5,14 @@
         "type": "shadow",
         "value": [
           {
-            "color": "{color.layer.-border.default}",
+            "color": "{color.layer.border.default}",
             "offsetX": "0",
             "offsetY": "1px",
             "blur": "1px",
             "spread": "0"
           },
           {
-            "color": "{color.layer.-border.default}",
+            "color": "{color.layer.border.default}",
             "offsetX": "0",
             "offsetY": "1px",
             "blur": "1px",
@@ -26,14 +26,14 @@
         "type": "shadow",
         "value": [
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "1px",
             "blur": "2px",
             "spread": "0"
           },
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "2px",
             "blur": "4px",
@@ -45,14 +45,14 @@
         "type": "shadow",
         "value": [
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "3px",
             "blur": "4px",
             "spread": "0"
           },
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "2px",
             "blur": "4px",
@@ -64,14 +64,14 @@
         "type": "shadow",
         "value": [
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "1px",
             "blur": "2px",
             "spread": "0"
           },
           {
-            "color": "{color.ui.-border.default}",
+            "color": "{color.ui.border.default}",
             "offsetX": "0",
             "offsetY": "1px",
             "blur": "1px",
