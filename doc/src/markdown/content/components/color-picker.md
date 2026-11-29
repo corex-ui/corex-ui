@@ -25,9 +25,7 @@ This component builds on top of the native `<input type=color>` experience and p
 
 The Color Picker component consists of the following data parts:
 
-`root`, `label`, `control`, `trigger`, `positioner`, `content`, `area`, `areaThumb`, `areaBackground`, `channelSlider`, `channelSliderLabel`, `channelSliderTrack`, `channelSliderThumb`, `channelSliderValueText`, `channelInput`, `transparencyGrid`, `swatchGroup`, `swatchTrigger`, `swatchIndicator`, `swatch`, `eyeDropperTrigger`, `formatTrigger`
-
-> The Eye Dropper feature relies on the Eye Dropper API, which is currently not supported on touch-screen devices.
+`root`, `label`, `control`, `trigger`, `positioner`, `content`, `area`, `areaThumb`, `areaBackground`, `channelSlider`, `channelSliderLabel`, `channelSliderTrack`, `channelSliderThumb`, `channelSliderValueText`, `channelInput`, `transparencyGrid`, `swatchGroup`, `swatchTrigger`, `swatchIndicator`, `swatch`, `formatTrigger`
 
 ```html
 <!-- render:preview -->
@@ -53,21 +51,6 @@ The Color Picker component consists of the following data parts:
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -190,21 +173,6 @@ You can also select "hsla" or "hsba"
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -307,21 +275,6 @@ You can also select "hsla" or "hsba"
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -450,21 +403,6 @@ Each color picker can be set with different settings with the following data-att
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -700,21 +638,6 @@ You must add a custom id for the color-picker and a event listener for your even
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">

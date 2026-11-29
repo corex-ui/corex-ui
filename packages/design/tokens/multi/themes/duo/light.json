@@ -2,56 +2,56 @@
   "theme": {
     "color": {
       "root": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#f3f2ef",
             "type": "color",
             "description": "1.05:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#544f4b",
             "type": "color",
             "description": "7.5:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#766c61",
             "type": "color",
             "description": "4.8:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-accent": {
+        "accent": {
           "default": {
             "value": "#5e5348",
             "type": "color",
             "description": "7:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-brand": {
+        "brand": {
           "default": {
             "value": "#6f4d3c",
             "type": "color",
             "description": "7:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-alert": {
+        "alert": {
           "default": {
             "value": "#8f3838",
             "type": "color",
             "description": "7:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-info": {
+        "info": {
           "default": {
             "value": "#3a5775",
             "type": "color",
             "description": "7:1 contrast against root-default (#f8f6f3)"
           }
         },
-        "-success": {
+        "success": {
           "default": {
             "value": "#2d5e47",
             "type": "color",
@@ -65,56 +65,56 @@
         }
       },
       "layer": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#f7f5f3",
             "type": "color",
             "description": "1.05:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#57524e",
             "type": "color",
             "description": "7.5:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#786f64",
             "type": "color",
             "description": "4.8:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-accent": {
+        "accent": {
           "default": {
             "value": "#61564a",
             "type": "color",
             "description": "7:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-brand": {
+        "brand": {
           "default": {
             "value": "#734f3f",
             "type": "color",
             "description": "7:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-alert": {
+        "alert": {
           "default": {
             "value": "#943a3a",
             "type": "color",
             "description": "7:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-info": {
+        "info": {
           "default": {
             "value": "#3c5a78",
             "type": "color",
             "description": "7:1 contrast against layer-default (#fcfbfa)"
           }
         },
-        "-success": {
+        "success": {
           "default": {
             "value": "#2f614a",
             "type": "color",
@@ -128,21 +128,21 @@
         }
       },
       "ui": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#ebe7e2",
             "type": "color",
             "description": "1.08:1 contrast against ui-active (#f3f0ec)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#514c48",
             "type": "color",
             "description": "7.5:1 contrast against ui-active (#f3f0ec)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#72685e",
             "type": "color",
@@ -166,21 +166,21 @@
         }
       },
       "ui-accent": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#837567",
             "type": "color",
             "description": "1.1:1 contrast against ui-accent-active (#7e6e60)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#ffffff",
             "type": "color",
             "description": "7.5:1 contrast against ui-accent-active (#7e6e60)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#fdfdfc",
             "type": "color",
@@ -204,21 +204,21 @@
         }
       },
       "ui-brand": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#996e59",
             "type": "color",
             "description": "1.1:1 contrast against ui-brand-active (#966751)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#ffffff",
             "type": "color",
             "description": "7.5:1 contrast against ui-brand-active (#966751)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#fffcfa",
             "type": "color",
@@ -242,21 +242,21 @@
         }
       },
       "ui-alert": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#b15353",
             "type": "color",
             "description": "1.1:1 contrast against ui-alert-active (#b24646)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#ffffff",
             "type": "color",
             "description": "7.5:1 contrast against ui-alert-active (#b24646)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#feeded",
             "type": "color",
@@ -280,21 +280,21 @@
         }
       },
       "ui-info": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#567ba0",
             "type": "color",
             "description": "1.1:1 contrast against ui-info-active (#4d759c)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#ffffff",
             "type": "color",
             "description": "7.5:1 contrast against ui-info-active (#4d759c)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#fafdff",
             "type": "color",
@@ -318,21 +318,21 @@
         }
       },
       "ui-success": {
-        "-border": {
+        "border": {
           "default": {
             "value": "#468467",
             "type": "color",
             "description": "1.1:1 contrast against ui-success-active (#3d7d5f)"
           }
         },
-        "-text": {
+        "text": {
           "default": {
             "value": "#ffffff",
             "type": "color",
             "description": "7.5:1 contrast against ui-success-active (#3d7d5f)"
           }
         },
-        "-muted": {
+        "muted": {
           "default": {
             "value": "#f9fefc",
             "type": "color",

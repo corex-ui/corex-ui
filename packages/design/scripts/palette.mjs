@@ -900,7 +900,7 @@ function toStyleDictionaryFormat(themes, themeName) {
     theme._contrastColors?.forEach(colorObj => {
       if (!colorObj.name || colorObj.name === bg._name) return;
 
-      const key = colorObj.name;
+      const key = colorObj.name.replace(/^-/, '');
       if (!result[themeKey].color[bg._name][key]) {
         result[themeKey].color[bg._name][key] = {};
       }
@@ -980,7 +980,7 @@ function toStyleDictionarySemanticFormat(themes) {
     // contrast colors
     theme._contrastColors?.forEach(colorObj => {
       if (!colorObj.name || colorObj.name === bgName) return;
-      const key = colorObj.name.startsWith('-') ? colorObj.name : `-${colorObj.name}`;
+      const key = colorObj.name.replace(/^-/, '');
       if (!result.color[bgName][key]) result.color[bgName][key] = {};
 
       colorObj.values?.forEach(v => {

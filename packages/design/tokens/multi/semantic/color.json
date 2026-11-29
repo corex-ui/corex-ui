@@ -5,51 +5,51 @@
         "value": "{theme.color.root.default}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.root.-border.default}",
+          "value": "{theme.color.root.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.root.-text.default}",
+          "value": "{theme.color.root.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.root.-muted.default}",
+          "value": "{theme.color.root.muted.default}",
           "type": "color"
         }
       },
-      "-accent": {
+      "accent": {
         "default": {
-          "value": "{theme.color.root.-accent.default}",
+          "value": "{theme.color.root.accent.default}",
           "type": "color"
         }
       },
-      "-brand": {
+      "brand": {
         "default": {
-          "value": "{theme.color.root.-brand.default}",
+          "value": "{theme.color.root.brand.default}",
           "type": "color"
         }
       },
-      "-alert": {
+      "alert": {
         "default": {
-          "value": "{theme.color.root.-alert.default}",
+          "value": "{theme.color.root.alert.default}",
           "type": "color"
         }
       },
-      "-info": {
+      "info": {
         "default": {
-          "value": "{theme.color.root.-info.default}",
+          "value": "{theme.color.root.info.default}",
           "type": "color"
         }
       },
-      "-success": {
+      "success": {
         "default": {
-          "value": "{theme.color.root.-success.default}",
+          "value": "{theme.color.root.success.default}",
           "type": "color"
         }
       }
@@ -59,51 +59,51 @@
         "value": "{theme.color.layer.default}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.layer.-border.default}",
+          "value": "{theme.color.layer.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.layer.-text.default}",
+          "value": "{theme.color.layer.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.layer.-muted.default}",
+          "value": "{theme.color.layer.muted.default}",
           "type": "color"
         }
       },
-      "-accent": {
+      "accent": {
         "default": {
-          "value": "{theme.color.layer.-accent.default}",
+          "value": "{theme.color.layer.accent.default}",
           "type": "color"
         }
       },
-      "-brand": {
+      "brand": {
         "default": {
-          "value": "{theme.color.layer.-brand.default}",
+          "value": "{theme.color.layer.brand.default}",
           "type": "color"
         }
       },
-      "-alert": {
+      "alert": {
         "default": {
-          "value": "{theme.color.layer.-alert.default}",
+          "value": "{theme.color.layer.alert.default}",
           "type": "color"
         }
       },
-      "-info": {
+      "info": {
         "default": {
-          "value": "{theme.color.layer.-info.default}",
+          "value": "{theme.color.layer.info.default}",
           "type": "color"
         }
       },
-      "-success": {
+      "success": {
         "default": {
-          "value": "{theme.color.layer.-success.default}",
+          "value": "{theme.color.layer.success.default}",
           "type": "color"
         }
       }
@@ -121,21 +121,21 @@
         "value": "{theme.color.ui.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui.-border.default}",
+          "value": "{theme.color.ui.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui.-text.default}",
+          "value": "{theme.color.ui.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui.-muted.default}",
+          "value": "{theme.color.ui.muted.default}",
           "type": "color"
         }
       }
@@ -153,21 +153,21 @@
         "value": "{theme.color.ui-accent.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui-accent.-border.default}",
+          "value": "{theme.color.ui-accent.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui-accent.-text.default}",
+          "value": "{theme.color.ui-accent.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui-accent.-muted.default}",
+          "value": "{theme.color.ui-accent.muted.default}",
           "type": "color"
         }
       }
@@ -185,21 +185,21 @@
         "value": "{theme.color.ui-brand.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui-brand.-border.default}",
+          "value": "{theme.color.ui-brand.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui-brand.-text.default}",
+          "value": "{theme.color.ui-brand.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui-brand.-muted.default}",
+          "value": "{theme.color.ui-brand.muted.default}",
           "type": "color"
         }
       }
@@ -217,21 +217,21 @@
         "value": "{theme.color.ui-alert.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui-alert.-border.default}",
+          "value": "{theme.color.ui-alert.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui-alert.-text.default}",
+          "value": "{theme.color.ui-alert.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui-alert.-muted.default}",
+          "value": "{theme.color.ui-alert.muted.default}",
           "type": "color"
         }
       }
@@ -249,21 +249,21 @@
         "value": "{theme.color.ui-info.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui-info.-border.default}",
+          "value": "{theme.color.ui-info.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui-info.-text.default}",
+          "value": "{theme.color.ui-info.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui-info.-muted.default}",
+          "value": "{theme.color.ui-info.muted.default}",
           "type": "color"
         }
       }
@@ -281,21 +281,21 @@
         "value": "{theme.color.ui-success.active}",
         "type": "color"
       },
-      "-border": {
+      "border": {
         "default": {
-          "value": "{theme.color.ui-success.-border.default}",
+          "value": "{theme.color.ui-success.border.default}",
           "type": "color"
         }
       },
-      "-text": {
+      "text": {
         "default": {
-          "value": "{theme.color.ui-success.-text.default}",
+          "value": "{theme.color.ui-success.text.default}",
           "type": "color"
         }
       },
-      "-muted": {
+      "muted": {
         "default": {
-          "value": "{theme.color.ui-success.-muted.default}",
+          "value": "{theme.color.ui-success.muted.default}",
           "type": "color"
         }
       }

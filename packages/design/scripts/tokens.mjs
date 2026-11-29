@@ -31,9 +31,11 @@ function registerTransforms() {
     transitive: true,
     name: 'name/kebab-no-default',
     transform: (token, config) => {
+      const colorRoles = new Set(['border', 'text', 'muted', 'accent', 'brand', 'alert', 'info', 'success']);
       const transformedName = token.path
         .map(part => part.replace(/([a-z0-9])([A-Z])/g, '$1-$2')
           .replace(/([A-Z])([A-Z][a-z])/g, '$1-$2').toLowerCase())
+        .map((part, index) => (index > 0 && colorRoles.has(part) ? `-${part}` : part))
         .join('-')
         .replace(/-default$/, '');
       return config.prefix ? `${config.prefix}--${transformedName}` : transformedName;
