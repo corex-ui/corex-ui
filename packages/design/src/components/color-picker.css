@@ -132,16 +132,6 @@
     aspect-ratio: 1 / 1;
   }
 
-  .color-picker [data-scope="color-picker"][data-part="eye-dropper-trigger"] {
-    @apply ui-trigger ui-trigger--square;
-  }
-
-  @media (pointer: coarse) {
-    [data-part="eye-dropper-trigger"] {
-      display: none;
-    }
-  }
-
   .color-picker [data-part="pickers"] {
     display: flex;
     flex-direction: row;

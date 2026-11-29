@@ -24,10 +24,7 @@ This component builds on top of the native <code>&lt;input type=color&gt;</code>
 <hr>
 <h2 id="anatomy" tabindex="-1"><a class="link" href="#anatomy">#</a> Anatomy</h2>
 <p>The Color Picker component consists of the following data parts:</p>
-<p><code>root</code>, <code>label</code>, <code>control</code>, <code>trigger</code>, <code>positioner</code>, <code>content</code>, <code>area</code>, <code>areaThumb</code>, <code>areaBackground</code>, <code>channelSlider</code>, <code>channelSliderLabel</code>, <code>channelSliderTrack</code>, <code>channelSliderThumb</code>, <code>channelSliderValueText</code>, <code>channelInput</code>, <code>transparencyGrid</code>, <code>swatchGroup</code>, <code>swatchTrigger</code>, <code>swatchIndicator</code>, <code>swatch</code>, <code>eyeDropperTrigger</code>, <code>formatTrigger</code></p>
-<blockquote>
-<p>The Eye Dropper feature relies on the Eye Dropper API, which is currently not supported on touch-screen devices.</p>
-</blockquote>
+<p><code>root</code>, <code>label</code>, <code>control</code>, <code>trigger</code>, <code>positioner</code>, <code>content</code>, <code>area</code>, <code>areaThumb</code>, <code>areaBackground</code>, <code>channelSlider</code>, <code>channelSliderLabel</code>, <code>channelSliderTrack</code>, <code>channelSliderThumb</code>, <code>channelSliderValueText</code>, <code>channelInput</code>, <code>transparencyGrid</code>, <code>swatchGroup</code>, <code>swatchTrigger</code>, <code>swatchIndicator</code>, <code>swatch</code>, <code>formatTrigger</code></p>
 
 <div class="preview">
   <div class="preview__display"><div
@@ -52,21 +49,6 @@ This component builds on top of the native <code>&lt;input type=color&gt;</code>
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -180,21 +162,6 @@ This component builds on top of the native <code>&lt;input type=color&gt;</code>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -321,21 +288,6 @@ This component builds on top of the native <code>&lt;input type=color&gt;</code>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -455,21 +407,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -572,21 +509,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -692,21 +614,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -809,21 +716,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -942,21 +834,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -1059,21 +936,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -1199,21 +1061,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -1344,21 +1191,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -1502,21 +1334,6 @@ You can also select &quot;hsla&quot; or &quot;hsba&quot;</p>
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -1726,21 +1543,6 @@ Description: The offset along the cross axis of the color picker relative to its
         data-channel="alpha"
         name="channel-input-alpha"
       />
-      <button data-part="eye-dropper-trigger">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9"
-          />
-        </svg>
-      </button>
     </div>
     <div data-part="positioner">
       <div data-part="content">
@@ -1855,21 +1657,6 @@ Description: The offset along the cross axis of the color picker relative to its
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;
@@ -1997,21 +1784,6 @@ Description: The offset along the cross axis of the color picker relative to its
         data-channel=&quot;alpha&quot;
         name=&quot;channel-input-alpha&quot;
       /&gt;
-      &lt;button data-part=&quot;eye-dropper-trigger&quot;&gt;
-        &lt;svg
-          xmlns=&quot;http://www.w3.org/2000/svg&quot;
-          fill=&quot;none&quot;
-          viewBox=&quot;0 0 24 24&quot;
-          stroke-width=&quot;1.5&quot;
-          stroke=&quot;currentColor&quot;
-        &gt;
-          &lt;path
-            stroke-linecap=&quot;round&quot;
-            stroke-linejoin=&quot;round&quot;
-            d=&quot;m15 11.25 1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 1 0-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25 12.75 9&quot;
-          /&gt;
-        &lt;/svg&gt;
-      &lt;/button&gt;
     &lt;/div&gt;
     &lt;div data-part=&quot;positioner&quot;&gt;
       &lt;div data-part=&quot;content&quot;&gt;

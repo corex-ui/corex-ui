@@ -125,23 +125,6 @@ test.describe("Color Picker rendering", () => {
     await expect(alphaInput).toHaveAttribute("step", "0.01");
   });
 
-  test("should render eye dropper trigger", async ({ page }) => {
-    const { parts } = getComponent(page, "basic-color-picker", [
-      "eye-dropper-trigger",
-    ]);
-
-    const eyeDropper = parts["eye-dropper-trigger"].first();
-    await expect(eyeDropper).toHaveAttribute("data-scope", "color-picker");
-    await expect(eyeDropper).toHaveAttribute("type", "button");
-    await expect(eyeDropper).toHaveAttribute(
-      "aria-label",
-      "Pick a color from the screen",
-    );
-
-    const svg = eyeDropper.locator("svg");
-    await expect(svg).toBeVisible();
-  });
-
   test("should render area with background and thumb", async ({ page }) => {
     const { parts } = getComponent(page, "basic-color-picker", [
       "area",

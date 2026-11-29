@@ -31,7 +31,6 @@ export class ColorPicker extends Component<colorPicker.Props, colorPicker.Api> {
       "area-background",
       "area-thumb",
       "swatch-group",
-      "eye-dropper-trigger",
     ];
     for (const part of parts) renderPart(this.el, part, this.api);
     const items = [
